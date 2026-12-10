@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Android build artifacts and local signing keys
+android/build/
+android/local-signing/
+dist/
+
+# Logs and OS files
+*.log
+.DS_Store
+.env*

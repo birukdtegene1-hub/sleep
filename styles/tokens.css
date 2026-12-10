@@ -1,0 +1,77 @@
+:root {
+  --radius: 1.25rem;
+  --background: oklch(98.5% 0.008 85);
+  --foreground: oklch(21% 0.015 285);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(21% 0.015 285);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(21% 0.015 285);
+  --primary: oklch(21% 0.015 285);
+  --primary-foreground: oklch(98.5% 0.008 85);
+  --secondary: oklch(95.5% 0.014 300);
+  --secondary-foreground: oklch(21% 0.015 285);
+  --muted: oklch(95.5% 0.014 300);
+  --muted-foreground: oklch(43% 0.025 285);
+  --accent: oklch(95.5% 0.014 300);
+  --accent-foreground: oklch(21% 0.015 285);
+  --destructive: oklch(57.7% 0.245 27.325);
+  --destructive-foreground: oklch(98.4% 0.003 247.858);
+  --border: oklch(21% 0.015 285 / 0.1);
+  --input: oklch(21% 0.015 285 / 0.16);
+  --ring: oklch(60% 0.2 295);
+
+  --blob-violet: oklch(72% 0.17 295);
+  --blob-blue: oklch(70% 0.17 262);
+  --blob-pink: oklch(79% 0.17 350);
+  --blob-amber: oklch(88% 0.15 88);
+  --blob-coral: oklch(71% 0.21 25);
+
+  --glass: oklch(100% 0 0 / 0.56);
+  --glass-strong: oklch(100% 0 0 / 0.78);
+  --glass-border: oklch(100% 0 0 / 0.8);
+  --shadow-soft: 0 24px 60px -28px oklch(40% 0.16 295 / 0.5);
+  --gradient-brand: linear-gradient(
+    120deg,
+    var(--blob-blue),
+    var(--blob-violet),
+    var(--blob-pink),
+    var(--blob-coral),
+    var(--blob-amber)
+  );
+}
+
+/* Rich, balanced twilight dark theme — calm at night without swallowing colors */
+.dark {
+  color-scheme: dark;
+  --background: oklch(19.5% 0.032 278);
+  --foreground: oklch(95% 0.01 85);
+  --card: oklch(25.5% 0.036 280);
+  --card-foreground: oklch(95% 0.01 85);
+  --popover: oklch(25.5% 0.036 280);
+  --popover-foreground: oklch(95% 0.01 85);
+  --primary: oklch(68% 0.13 278);
+  --primary-foreground: oklch(98% 0.006 85);
+  --secondary: oklch(29% 0.038 282);
+  --secondary-foreground: oklch(94% 0.012 85);
+  --muted: oklch(29% 0.038 282);
+  --muted-foreground: oklch(80% 0.024 280);
+  --accent: oklch(31% 0.042 282);
+  --accent-foreground: oklch(95% 0.01 85);
+  --destructive: oklch(70% 0.17 22);
+  --destructive-foreground: oklch(98% 0.004 85);
+  --border: oklch(100% 0 0 / 0.13);
+  --input: oklch(100% 0 0 / 0.19);
+  --ring: oklch(72% 0.14 282);
+
+  /* Luminous twilight aurora colors that glow cleanly through frosted glass */
+  --blob-violet: oklch(52% 0.17 292);
+  --blob-blue: oklch(50% 0.16 260);
+  --blob-pink: oklch(56% 0.16 346);
+  --blob-amber: oklch(64% 0.14 78);
+  --blob-coral: oklch(56% 0.16 26);
+
+  --glass: oklch(24.5% 0.034 280 / 0.56);
+  --glass-strong: oklch(23.5% 0.035 280 / 0.8);
+  --glass-border: oklch(100% 0 0 / 0.16);
+  --shadow-soft: 0 24px 60px -28px oklch(6% 0.025 278 / 0.72);
+}

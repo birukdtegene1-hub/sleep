@@ -1,0 +1,14 @@
+{
+  "appName": "lull",
+  "title": "Lull — Sleep planner and alarms",
+  "description": "Choose a wake-up time, a bedtime or a nap. Lull works out your sleep cycles and sets the alarms.",
+  "heroHeadline": "Your next rest, made simple.",
+  "footerDisclaimer": "These times are estimates. Actual sleep cycles vary.",
+  "alarmWebNote": "Keep Lull open on your screen so alarms and reminders can ring.",
+  "alarmNativeNote": "Alarms ring even when Lull is closed.",
+  "nav": [
+    { "href": "/", "label": "Sleep" },
+    { "href": "/timer", "label": "Timer" },
+    { "href": "/unwind", "label": "Wind down" }
+  ]
+}
